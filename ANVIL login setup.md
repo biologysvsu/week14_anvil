@@ -31,3 +31,43 @@
     ```
     ssh x-yourusername@anvil.rcac.purdue.edu
     ```
+You may have noticed that you can use the Anvil shell directly in your browser through **Anvil Open OnDemand**. The browser shell works without an SSH key. If you prefer to connect through **PowerShell** or **Mac Terminal**, use the SSH key setup steps above. Either option is fine.
+
+### Home directory
+
+Just like on Bridges-2, you have a personal home directory on Anvil. Use it for small files.
+
+To go to your home directory and see its full path, run:
+
+```bash
+cd ~
+pwd
+```
+
+Your path will look like `/home/x-yourusername`.
+
+### Shared project directory (like Ocean on Bridges-2)
+
+Anvil’s shared project directory is the closest equivalent to Ocean on Bridges-2. Everyone on our Anvil allocation shares a **5 TB storage quota**. Use your own working folder inside the project directory for your input data, job scripts, and results.
+
+To open the shared project directory and list its contents, run:
+
+```bash
+cd /anvil/projects/x-bio260488
+ls
+```
+
+### Scratch directory
+
+Your personal scratch directory is temporary working space. Use it when a job needs extra room for large temporary files or intermediate outputs.
+
+To go to your scratch directory and see its full path, run:
+
+```bash
+cd "$SCRATCH"
+pwd
+```
+
+Your path will look like `/anvil/scratch/x-yourusername`.
+
+**Note:** If you run a job in scratch, save any results you want to keep in your working folder under `/anvil/projects/x-bio260488`.
