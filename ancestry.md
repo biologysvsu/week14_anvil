@@ -1,4 +1,4 @@
-# BIOL 443 | A mystery sample in the 1000 Genomes Project
+# BIOL 443 | Ancestry of a mystery sample
 
 You have chromosome 22 genotypes from individuals in the 1000 Genomes Project. The reference samples and one mystery sample are provided in separate VCFs. Merge them, then use **principal component analysis (PCA)** to determine which reference group the mystery sample clusters closest to. Show where it falls on your plot, explain what supports your conclusion, and describe how confident you are.
 
